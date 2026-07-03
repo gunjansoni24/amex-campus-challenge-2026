@@ -1,6 +1,6 @@
 # Amex Campus Challenge 2026 — Premier Card Profitability Ranking
 
-**Result: 87.1% score **
+**Result: 87.1% score**
 
 Round 1 of American Express's Campus Challenge 2026 asked participants to design a
 framework for ranking ~500,000 anonymized Premier Card cardmembers by estimated
