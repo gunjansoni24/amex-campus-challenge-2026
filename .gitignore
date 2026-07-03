@@ -1,0 +1,13 @@
+# Competition data (not redistributed per contest rules)
+data/
+outputs/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS
+.DS_Store
